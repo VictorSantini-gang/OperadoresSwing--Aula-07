@@ -1,0 +1,10 @@
+private void btnDividirActionPerformed(java.awt.event.ActionEvent evt) {                                           
+        // TODO add your handling code here:
+        int n = Integer.parseInt(txtNum.getText());
+        int d = Integer.parseInt(txtDen.getText());
+        float div = n / d;
+        float rest = n % d;
+        lblDiv.setText(Float.toString(div));
+        float res = n % d;
+        lblResto.setText(Float.toString(res));        
+    }                                          
